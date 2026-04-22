@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Caffe Mocha",
+    "subtitle": "Deep Foam",
+    "price": 4.53,
+    "rating": 4.8,
+    "desc": "A cappuccino is an approximately 150 ml (5 oz) beverage, with 25 ml of espresso coffee and 85ml of fresh milk the fo..",
+    "image": "mochadetail",
+    "category": "Machiato"
+  },
+  {
+    "id": "2",
+    "name": "Flat White",
+    "subtitle": "Espresso",
+    "price": 3.53,
+    "rating": 4.8,
+    "desc": "Smooth espresso with steamed milk, perfect for a balanced coffee experience.",
+    "image": "flatwhite",
+    "category": "Latte"
+  },
+  {
+    "id": "3",
+    "name": "Machiato",
+    "subtitle": "Matcha ",
+    "price": 4.53,
+    "rating": 4.8,
+    "desc": "A cappuccino is an approximately 150 ml (5 oz) beverage, with 25 ml of espresso coffee and 85ml of fresh milk the fo..",
+    "image": "machiato",
+    "category": "Machiato"
+  },
+  {
+    "id": "4",
+    "name": "Latte",
+    "subtitle": "Latte",
+    "price": 3.53,
+    "rating": 4.8,
+    "desc": "Smooth espresso with steamed milk, perfect for a balanced coffee experience.",
+    "image": "latte",
+    "category": "Latte"
+  }
+]
